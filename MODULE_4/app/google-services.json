@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "771019821172",
+    "project_id": "cloudconnect-b6816",
+    "storage_bucket": "cloudconnect-b6816.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771019821172:android:9ba45882f78dfd02190121",
+        "android_client_info": {
+          "package_name": "com.example.cloudconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArEGyfvm9AoFRQgHeuoimKq8IVah1VQWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
