@@ -1,0 +1,104 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="#6549A5"
+            android:backgroundTint="#EAE4F5" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Cart 🛒"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#252238"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Review your delicious choices"
+            android:textSize="14sp"
+            android:textColor="#77758A"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:id="@+id/cartItemsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/textEmptyCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your cart is empty!"
+            android:textSize="17sp"
+            android:textColor="#77758A"
+            android:gravity="center"
+            android:padding="30dp"
+            android:visibility="gone" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DDDAE5"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Summary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#252238" />
+
+        <TextView
+            android:id="@+id/textCartTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: ₹0"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#6549A5"
+            android:layout_marginTop="15dp" />
+
+        <Button
+            android:id="@+id/buttonClearCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear Cart"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#EAE4F5"
+            android:textColor="#6549A5" />
+
+        <Button
+            android:id="@+id/buttonCheckout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Proceed to Checkout"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6B50A8"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="25dp" />
+
+    </LinearLayout>
+
+</ScrollView>
